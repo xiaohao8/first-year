@@ -1,0 +1,109 @@
+/* Full-bleed undersea theatre, with the shorter games on a strip below the illustration. */
+.arcade:is(.deep,.diving-cover){
+  --foam:#defff8;--sun:#ffdf98;background:#041329;color:#fff7dc;isolation:isolate;
+  touch-action:none;overflow:hidden;
+}
+.arcade .blue-sea{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#stage:has(.arcade:is(.deep,.diving-cover)) .grain{opacity:.08}
+#stage:has(.arcade:is(.deep,.diving-cover)) #sound{color:var(--cream);font-size:18px}
+#stage:has(.under-glass,.tide-memory,.diving-cover .overlay) #sound{display:none}
+.arcade:is(.deep,.diving-cover) :is(.go-out,.pause,.dive-album){
+  color:#e1fcfa;text-shadow:0 2px 6px #06203f;font-size:26px;white-space:nowrap;
+}
+.arcade:is(.deep,.diving-cover) .go-out{left:58px;top:30px}
+.arcade.deep .pause{right:265px}
+.arcade .dive-album{position:absolute;top:35px;right:285px;padding:14px 24px}
+.dive-album span{font:31px var(--book);margin-right:8px}
+.dive-lead{position:absolute;left:111px;top:167px;width:610px;text-shadow:0 4px 19px #011532bd}
+.dive-lead .dive-kicker{color:#9de9e4;font-size:24px;letter-spacing:.15em;display:flex;align-items:center;gap:20px}
+.dive-kicker:before{content:"";display:inline-block;width:50px;border-top:2px solid #90e6e3b0}
+.arcade .dive-lead h1{font:700 111px/1.34 var(--cn);letter-spacing:.095em;color:#fff4d0;margin:5px 0 27px -6px}
+.dive-lead em{position:absolute;left:331px;top:139px;font:600 63px/1 var(--hand);white-space:nowrap;color:#8ff6e3;transform:rotate(-9deg);text-shadow:0 3px 9px #03243f}
+.dive-lead p{font-size:27px;line-height:1.77;letter-spacing:.025em;color:#e1f6fb}
+.arcade .dive-cta,.dive-recall{font:700 26px/1.3 var(--cn);color:var(--foam);padding:18px 32px;letter-spacing:.06em;white-space:nowrap;border:1px solid #d4fff283;border-radius:48px;transition:transform .2s,background .2s}
+.arcade .dive-cta.lit{color:#312523;border:2px solid #fce6b4;background:linear-gradient(160deg,#ffedbc,#ffc76b);box-shadow:inset 0 0 0 4px #fff2be55,0 6px 25px #0515347a,0 0 30px #ffcc6e24}
+.arcade .dive-lead .lit{margin-top:35px;font-size:31px;padding:21px 53px}
+.arcade :is(.dive-cta,.dive-recall,.dive-album):hover{transform:translateY(-4px);filter:brightness(1.12)}
+.dive-recall{border:0;margin-left:14px}
+.short-games{position:absolute;inset:auto 93px 57px}
+.short-games header{display:flex;align-items:center;gap:25px;margin:0 3px 18px;font-size:25px;letter-spacing:.17em;color:#eaf7f2}
+.short-games header i{flex:1;border-top:1px solid #a1dbe24a}
+.short-games header small{font:16px var(--mono);letter-spacing:.23em;color:#a9dfdd}
+.short-games>div{display:flex;gap:26px}
+.arcade .short-games .admit{
+  top:0;flex:1;width:auto;min-width:0;display:flex;align-items:center;gap:22px;text-align:left;
+  border:1px solid #b7ece64a;background:linear-gradient(100deg,#0a2b42ed,#102b43ca);border-radius:13px;
+  filter:none;transform:none;transition:transform .22s,border-color .22s,background-color .22s;padding:12px;
+}
+.arcade .short-games .admit:is(:hover,:focus-visible){transform:translateY(-7px);border-color:#fbe5ad;background-color:#23617c}
+.arcade .short-games .art{width:166px;height:119px;border:0;border-radius:7px;flex:none}
+.arcade .short-games .art canvas{height:100%}
+.arcade .short-games small{font:600 18px var(--cn);letter-spacing:.11em;color:#9dd3d3}
+.arcade .short-games .admit strong{margin:2px 0;font-size:32px;text-indent:0;letter-spacing:.05em}
+.arcade .short-games .admit>span:last-child{font:600 19px/1.55 var(--cn);white-space:nowrap;color:#fdf1d5}
+.diving-cover .album{gap:33px}
+.diving-cover .album .record{width:269px}
+.diving-cover .album img,.diving-cover .album .locked{height:281px}
+.tide-level{position:absolute;top:45px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:26px;font:700 32px var(--cn);letter-spacing:.14em;text-shadow:0 2px 6px #001d3699}
+.tide-level small{font:22px var(--mono);letter-spacing:.05em;color:#d0ffff}
+.tide-level .marks{display:flex;gap:16px;margin-left:9px}
+.tide-level .marks i{width:20px;height:20px;transform:rotate(45deg);border:2px solid var(--sun);box-shadow:0 1px 4px #05112477}
+.tide-level .marks i.got{background:var(--sun);box-shadow:0 0 20px #ffd570bd}
+.tide-task{position:absolute;bottom:34px;left:398px;right:398px;text-align:center;pointer-events:none;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:13px;min-height:145px}
+.tide-task p{font:600 29px/1.47 var(--cn);color:#fff5dc;text-shadow:0 3px 11px #00102a;letter-spacing:.02em}
+.tide-task>div,.deep nav{display:flex;gap:25px;pointer-events:auto;align-items:center}
+.tide-task .dive-cta{min-width:186px}
+.dive-controls{position:absolute;bottom:13px;height:219px;display:flex;align-items:center;gap:19px;color:var(--tint);padding:15px 23px;cursor:pointer;touch-action:none}
+.dive-controls.set-0{left:30px}
+.dive-controls.set-1{right:30px;flex-direction:row-reverse;text-align:right}
+.dive-controls *{pointer-events:none}
+.dive-controls strong{font-size:26px}
+.dive-controls p{font-size:20px;color:var(--foam);padding-top:7px;white-space:nowrap}
+.joy{width:173px;height:173px;border:2px solid currentColor;border-radius:50%;background:#031636b8;position:relative;box-shadow:0 0 0 6px #c7f5ff10,inset 0 1px 31px #a2f9ff25}
+.joy span{position:absolute;inset:66px;display:grid;place-items:center;font:25px var(--mono)}
+.set-1 .joy span{font:32px Arial,sans-serif}
+.joy span:nth-child(1){translate:0 -62px}
+.joy span:nth-child(2){translate:-62px 0}
+.joy span:nth-child(3){translate:0 62px}
+.joy span:nth-child(4){translate:62px 0}
+.joy i{position:absolute;inset:49px;border:2px solid currentColor;border-radius:50%;box-shadow:0 0 23px #c5f9ff53;background:linear-gradient(145deg,#e1ffff54,#00163133),#122b40}
+.joy i:before{content:"";position:absolute;inset:25px;border-radius:100%;background:currentColor}
+.under-glass{position:absolute;inset:0;z-index:6;display:grid;place-items:center;background:#020a1a99;animation:fade .27s both}
+.dive-panel{padding:62px 81px;border-radius:24px;border:1px solid #d0fdf862;background:linear-gradient(135deg,#0f4459,#0a1a34);text-align:center;box-shadow:0 19px 71px #0004}
+.deep .dive-panel h2,.deep .tide-memory h2{font:700 53px/1.7 var(--cn);margin:14px 0}
+.dive-panel small,.tide-memory small{color:#b4f2ed;letter-spacing:.14em;font-size:22px}
+.dive-panel p,.tide-memory p{color:#d5f1ee;line-height:1.85;font-size:27px}
+.deep nav{margin-top:36px;justify-content:center}
+.deep .snap{margin:0;text-align:center;width:327px;transform:rotate(-6deg);padding:14px}
+.deep .snap img{height:350px}
+.deep figcaption{font:600 38px var(--hand);color:#724934;margin-top:7px}
+.with-print{display:flex;align-items:center;gap:69px;text-align:left}
+.with-print nav,.tide-memory nav{justify-content:flex-start}
+.tide-memory{position:absolute;inset:0;background:radial-gradient(ellipse at 35% 46%,#206579,#081c32 71%);animation:fade .65s both}
+.tide-memory canvas{position:absolute;width:865px;left:80px;top:127px;transform:rotate(-6deg);box-shadow:0 20px 58px #020a1aaa}
+.deep .tide-memory figure{position:absolute;top:415px;left:656px;transform:rotate(10deg);width:284px}
+.tide-memory .snap img{height:265px}
+.tide-memory figcaption{font-size:27px}
+.tide-memory>div{position:absolute;top:248px;left:988px}
+.deep .tide-memory nav{gap:14px}
+.deep .tide-memory .dive-cta{padding:18px 24px}
+.tide-pose{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 20%,#0d546e,#051127 79%);animation:fade .48s both}
+.tide-pose canvas{width:1510px;position:absolute;top:-110px;left:45px;clip-path:inset(15% 2.4% 17%);pointer-events:none}
+.tide-pose .go-out{background:#05142b99;border-radius:36px}
+.shot-controls{position:absolute;bottom:0;left:0;right:0;height:204px;display:flex;justify-content:space-around;align-items:center;text-align:center;background:#05172d}
+.shot-controls h2{font-size:37px;letter-spacing:.09em;margin-bottom:9px}
+.shot-controls p{color:var(--foam)}
+.shot-controls .dive-cta{position:relative;min-width:310px;height:105px;font-size:36px}
+.shot-controls .dive-cta:after{content:"";position:absolute;left:8%;bottom:-16px;width:84%;height:6px;background:#ffdd7e;transform:scaleX(var(--remain,0));transform-origin:left}
+.tide-memory.fresh:after{position:absolute;content:"";inset:0;pointer-events:none;background:#ffefd4;animation:fade .68s reverse both}
+@media (max-height:540px),(pointer:coarse){
+  .arcade .short-games .admit>span:last-child{font-size:22px}
+  .arcade .short-games .admit strong{font-size:35px}
+  .arcade .short-games .art{width:137px;height:113px}
+  .dive-controls p{font-size:23px}
+  .arcade .dive-cta{font-size:29px}
+  .arcade .dive-lead .lit{font-size:35px}
+  .arcade .dive-lead p{font-size:30px}
+  .arcade .dive-lead{top:146px}
+  .tide-task p{font-size:31px}
+}

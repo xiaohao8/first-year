@@ -1,0 +1,94 @@
+小易 & 小豪 · 我们的第一年 · Наш первый год
+信封上的邮票、纪念戳和火漆图案由本项目绘制。西里尔衬线字使用 Cormorant Garamond 正体及斜体子集，许可见 fonts/cormorantgaramond-license.txt。
+四卷胶片与日记中的照片均来自本项目 public/images；原日记书页来自 dist/assets/pages。
+星空：文森特·梵高《星月夜》（The Starry Night，1889），纽约现代艺术博物馆藏。公版图像来自 Google Art Project / Wikimedia Commons，已裁边、调色、缩放，并据画面笔触制作动态效果。
+https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+音乐沿用 evening.mp3，新增中文排版使用项目内 Noto Serif SC 字体的子集。保留原书许可。
+手账标题和手写标注使用霞鹜文楷 Medium 网页子集（fonts/pen.woff2），来自 https://github.com/lxgw/LxgwWenKai ，SIL OFL 1.1 许可见 fonts/pen-license.txt。
+本版包含个人照片和信件，请妥善保管。下列清单记录原暗房版本的素材来源，融合版仅沿用其背景纹理与字体。
+
+Four rolls, one us · 摄影与材质来源
+照片经裁切、缩放、调色及颗粒处理；背景取材于下列纹理并重绘光影。原片许可、作者与作品链接如下。
+
+mature/01.jpg · “White Magnolia” — ali_gata1970 · https://www.flickr.com/photos/16309307@N04/7870530832/ · https://creativecommons.org/licenses/by/2.0/
+mature/02.jpg · “BC - Picnic” — vastateparksstaff · https://www.flickr.com/photos/37922399@N05/26933173737/ · https://creativecommons.org/licenses/by/2.0/
+mature/03.jpg · “Dune Study III (Croissant).jpg” — Emmanuel Debrand · https://www.flickr.com/photos/117085583@N05/32030203143/ · https://creativecommons.org/licenses/by/2.0/
+mature/04.jpg · “Pink Flamingo” — joncutrer · https://www.flickr.com/photos/47121680@N00/48666339731/ · https://creativecommons.org/licenses/by/2.0/
+mature/05.jpg · “Desert Road” — oatsy40 · https://www.flickr.com/photos/68089229@N06/8596781311/ · https://creativecommons.org/licenses/by/2.0/
+mature/06.jpg · “Daisy Field” — cogdogblog · https://www.flickr.com/photos/37996646802@N01/4816756425/ · https://creativecommons.org/publicdomain/zero/1.0/
+mature/07.jpg · “Beautiful blooming bouquet - Credit to https://homegets.com/” — homegets.com https://homegets.com/ · https://www.flickr.com/photos/141436406@N04/43845076561/ · https://creativecommons.org/licenses/by/2.0/
+mature/08.jpg · “Cloudy Steps” — Ludek Rolecek · https://www.flickr.com/photos/91056727@N07/8726545600/ · https://creativecommons.org/licenses/by/2.0/
+mature/09.jpg · “Hello, mountains!” — Nawarona · https://www.flickr.com/photos/149610072@N06/34474476273/ · https://creativecommons.org/licenses/by/2.0/
+mature/10.jpg · “couple with dog on beach” — Trace Nietert · https://www.flickr.com/photos/53553325@N06/6751375673/ · https://creativecommons.org/licenses/by/2.0/
+mature/11.jpg · “Sparks & Haze” — Garden State Hiker · https://www.flickr.com/photos/42693172@N05/7730012434/ · https://creativecommons.org/licenses/by/2.0/
+mature/12.jpg · “Walking with my love at sunset” — docoverachiever · https://www.flickr.com/photos/90692748@N04/21532397604/ · https://creativecommons.org/licenses/by/2.0/
+mature/13.jpg · “Cherry blossom” — Khrl Zhfr · https://www.flickr.com/photos/26037046@N00/5680781911/ · https://creativecommons.org/licenses/by/2.0/
+mature/14.jpg · “Locked Bikes To Each Other” — sudoshift · https://www.flickr.com/photos/64355762@N06/5937452499/ · https://creativecommons.org/licenses/by/2.0/
+mature/15.jpg · “Waves” — ewen and donabel · https://www.flickr.com/photos/85979850@N00/15376223846/ · https://creativecommons.org/licenses/by/2.0/
+mature/16.jpg · “wildflower meadow” — jenny downing · https://www.flickr.com/photos/7941044@N06/3541179281/ · https://creativecommons.org/licenses/by/2.0/
+mature/17.jpg · “Lost balloon” — Ruth and Dave · https://www.flickr.com/photos/95142644@N00/699751062/ · https://creativecommons.org/licenses/by/2.0/
+mature/18.jpg · “Lomography 800” — kevin1024 · https://www.flickr.com/photos/62742868@N00/17189675159/ · https://creativecommons.org/licenses/by/2.0/
+mature/19.jpg · “Sky Ballet” — Marie-Baeten · https://www.flickr.com/photos/155423788@N03/38054486096/ · https://creativecommons.org/licenses/by/2.0/
+mature/20.jpg · “Sunrise @ Lac d'Annecy” — *_* · https://www.flickr.com/photos/22539273@N00/36968821604/ · https://creativecommons.org/licenses/by/2.0/
+mature/21.jpg · “summer colors” — Muffet · https://www.flickr.com/photos/53133240@N00/176749707/ · https://creativecommons.org/licenses/by/2.0/
+mature/22.jpg · “Pink flamingos” — Jeanne Menjoulet · https://www.flickr.com/photos/96925387@N00/25540942388/ · https://creativecommons.org/licenses/by/2.0/
+mature/23.jpg · “Sutro Baths - San Francisco, CA” — vwcampin · https://www.flickr.com/photos/125112383@N06/41332931281/ · https://creativecommons.org/licenses/by/2.0/
+mature/24.jpg · “Tofino romance” — Ruth and Dave · https://www.flickr.com/photos/95142644@N00/8003867849/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/01.jpg · “Empire State -  New York City” — Arch_Sam · https://www.flickr.com/photos/132084522@N05/17178926219/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/02.jpg · “Good Morning Friends!” — JillTheThrill · https://www.flickr.com/photos/33143245@N02/52204278389/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/03.jpg · “Sunset 夕焼け” — Cool-Rock.com · https://www.flickr.com/photos/30389035@N07/23211543319/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/04.jpg · “Overpass.” — gracewardphotographynyc · https://www.flickr.com/photos/15802578@N00/26197984901/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/05.jpg · “rooftop sunset” — skyleafbunny · https://www.flickr.com/photos/96239471@N03/24190011219/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/06.jpg · “Sleep” — akk_rus · https://www.flickr.com/photos/8414198@N04/41054632752/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/07.jpg · “Capitol Theatre night neon” — Jnzl's Photos · https://www.flickr.com/photos/102748040@N03/23514198056/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/08.jpg · “A Couple Walking with Shadows” — Nick Page Photos · https://www.flickr.com/photos/27506472@N04/13538736263/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/09.jpg · “Denver Sunset at Tamayo Restaurant” — nan palmero · https://www.flickr.com/photos/97402086@N00/15102273490/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/10.jpg · “Sun Day Cushion” — erix! · https://www.flickr.com/photos/68387408@N00/2956809701/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/11.jpg · “Teddy bear” — Droid Gingerbread · https://www.flickr.com/photos/63259711@N04/5956763561/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/12.jpg · “February 6, 2011” — Jeremy Jenum · https://www.flickr.com/photos/63947148@N00/5423247351/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/13.jpg · “Ferris wheel and the sunset” — ruifernandes · https://www.flickr.com/photos/76894491@N00/6838195539/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/14.jpg · “Sunset Bird Flight” — GLYancy · https://www.flickr.com/photos/141788246@N08/51682880469/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/15.jpg · “Rainy night on Rue Notre-Dame 2 (Montreal)” — MassiveKontent · https://www.flickr.com/photos/149819905@N03/47600341732/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/16.jpg · “Clouds at sunset” — Sjensen~ · https://www.flickr.com/photos/132995635@N08/30075802676/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/17.jpg · “Cinema Seats” — qubodup · https://www.flickr.com/photos/21051491@N02/16121543351/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/18.jpg · “Vilia - Redscale - Arriving Tram” — Kojotisko · https://www.flickr.com/photos/98796230@N03/14747930852/ · https://creativecommons.org/publicdomain/zero/1.0/
+slowdays/19.jpg · “Looking inside Frati Gelato Cafe” — winecountrymedia · https://www.flickr.com/photos/136394702@N02/23331716911/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/20.jpg · “Sunset on the lighthouse” — aevarg · https://www.flickr.com/photos/25999920@N00/31059643308/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/21.jpg · “The sky is on fire.” — aπ · https://www.flickr.com/photos/52002849@N07/24244723061/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/22.jpg · “Rooftop sunset” — Uros_N · https://www.flickr.com/photos/134629844@N02/33715771334/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/23.jpg · “Rainy street” — YLev · https://www.flickr.com/photos/48110224@N08/52623643222/ · https://creativecommons.org/licenses/by/2.0/
+slowdays/24.jpg · “Italian sunset - Paola, Italy - Seascape photography” — Giuseppe Milo (www.gmilo.com) · https://www.flickr.com/photos/87690240@N03/49268815281/ · https://creativecommons.org/licenses/by/2.0/
+faraway/01.jpg · “Platform” — illustir · https://www.flickr.com/photos/12505664@N00/9933079484/ · https://creativecommons.org/licenses/by/2.0/
+faraway/02.jpg · “Saas Fee, Switzerland” — Robert J Heath · https://www.flickr.com/photos/67769979@N06/28822109720/ · https://creativecommons.org/licenses/by/2.0/
+faraway/03.jpg · “东达山垭口 / Dongda Mountain pass” — livepine · https://www.flickr.com/photos/75275041@N00/487068405/ · https://creativecommons.org/licenses/by/2.0/
+faraway/04.jpg · “Above the clouds, Eyjafjallajokull pass, Iceland” — Dimitry B · https://www.flickr.com/photos/61533954@N00/10890870976/ · https://creativecommons.org/licenses/by/2.0/
+faraway/05.jpg · “Natural Symmetry” — Fabiano'Photography · https://www.flickr.com/photos/162954618@N08/38595706460/ · https://creativecommons.org/licenses/by/2.0/
+faraway/06.jpg · “Reflecting on a quiet life” — WISEBUYS21 · https://www.flickr.com/photos/132271845@N05/47309357441/ · https://creativecommons.org/publicdomain/zero/1.0/
+faraway/07.jpg · “MIsty forest” — Ramabhadrran TS · https://www.flickr.com/photos/104101644@N04/10112980254/ · https://creativecommons.org/licenses/by/2.0/
+faraway/08.jpg · “Old Town Dubrovnik, Croatia” — Matt-Zimmerman · https://www.flickr.com/photos/16725630@N00/5609482928/ · https://creativecommons.org/licenses/by/2.0/
+faraway/09.jpg · “Church Tower” — johnomason · https://www.flickr.com/photos/91451979@N00/14331282140/ · https://creativecommons.org/licenses/by/2.0/
+faraway/10.jpg · “Night view of the lights on the hilly streets of the city Porto, seen from Vila Nova de Gaia, Portugal, December 2023” — sergei.gussev · https://www.flickr.com/photos/133200397@N03/53420805957/ · https://creativecommons.org/licenses/by/2.0/
+faraway/11.jpg · “Sunset” — Ellen Munro · https://www.flickr.com/photos/89926270@N00/14350764511/ · https://creativecommons.org/licenses/by/2.0/
+faraway/12.jpg · “Camping on Kesugi Ridge. Denali State Park, Alaska” — Paxson Woelber · https://www.flickr.com/photos/59306007@N08/28355161722/ · https://creativecommons.org/licenses/by/2.0/
+faraway/13.jpg · “Trees and fog around mountain lake, Oregon” — Bonnie Moreland (free images) · https://www.flickr.com/photos/66741228@N05/51008789123/ · https://creativecommons.org/publicdomain/mark/1.0/
+faraway/14.jpg · “Alpine waterfall cascading over rugged rocks in Maria Alm, Austria, July 2018” — sergei.gussev · https://www.flickr.com/photos/133200397@N03/47168608421/ · https://creativecommons.org/licenses/by/2.0/
+faraway/15.jpg · “RhB Klosters - Old Rail Bridge” — Welcome to Switzerland backstage! · https://www.flickr.com/photos/70981241@N00/44960614005/ · https://creativecommons.org/licenses/by/2.0/
+faraway/16.jpg · “a misty autumn morning” — e27182818284 · https://www.flickr.com/photos/130870572@N03/36762844553/ · https://creativecommons.org/licenses/by/2.0/
+faraway/17.jpg · “Flocking Back to the Hills of Cronan Ranch” — blmcalifornia · https://www.flickr.com/photos/50976304@N07/40304104730/ · https://creativecommons.org/publicdomain/mark/1.0/
+faraway/18.jpg · “Aiguille du Midi, Mont-Blanc” — bortescristian · https://www.flickr.com/photos/79653482@N00/7592710062/ · https://creativecommons.org/licenses/by/2.0/
+faraway/19.jpg · “California Hills” — JoshBerglund19 · https://www.flickr.com/photos/79877212@N00/477837728/ · https://creativecommons.org/licenses/by/2.0/
+faraway/20.jpg · “Sunbeams” — Aah-Yeah · https://www.flickr.com/photos/25733107@N04/5482533131/ · https://creativecommons.org/licenses/by/2.0/
+faraway/21.jpg · “Old Town Retymnon” — Identity Photogr@phy · https://www.flickr.com/photos/33254102@N04/3979527395/ · https://creativecommons.org/licenses/by/2.0/
+faraway/22.jpg · “Paulina Lake at Twilight, Oregon” — Bonnie Moreland (free images) · https://www.flickr.com/photos/66741228@N05/50249210367/ · https://creativecommons.org/publicdomain/mark/1.0/
+faraway/23.jpg · “Tower Bridge after dark” — Donnchadh H · https://www.flickr.com/photos/29057345@N04/50400992682/ · https://creativecommons.org/licenses/by/2.0/
+faraway/24.jpg · “Shinkansen Platform, Kyoto, Japan” — Ray_LAC · https://www.flickr.com/photos/15132846@N00/22860675903/ · https://creativecommons.org/licenses/by/2.0/
+Texture · “Red Drapery” — shaire productions · https://www.flickr.com/photos/9822107@N08/3056579358/ · https://creativecommons.org/licenses/by/2.0/
+Texture · “Old Paper Texture” — 'Playingwithbrushes' · https://www.flickr.com/photos/82518118@N00/2546732241/ · https://creativecommons.org/licenses/by/2.0/
+Texture · “cork” — *nacnud* · https://www.flickr.com/photos/26224875@N02/5478211457/ · https://creativecommons.org/licenses/by/2.0/
+Texture · “Old Wooden Board” — dejankrsmanovic · https://www.flickr.com/photos/155403590@N07/46421703874/ · https://creativecommons.org/licenses/by/2.0/
+Texture · “grunge kraft paper surface” — Creativity103 · https://www.flickr.com/photos/36894712@N04/14705217522/ · https://creativecommons.org/licenses/by/2.0/
+Texture · “recycled-paper” — Ruparo.nl · https://www.flickr.com/photos/77123499@N03/30267005012/ · https://creativecommons.org/licenses/by/2.0/
+
+字体按飞书妙搭镜像样式表缓存，许可见 fonts 目录。
+俄语手写体 caveat-ru.woff2 为 Caveat 2.000 的西里尔字母子集，遵循 SIL OFL 1.1，详见 fonts/caveat-license.txt。
+https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=DM+Mono:wght@400;500&family=Special+Elite&family=Caveat:wght@500;700&family=Noto+Serif+SC:wght@400;600&display=swap

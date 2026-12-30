@@ -1,0 +1,203 @@
+/* The postage, album binding and darkroom labels share a two-colour print palette. */
+@font-face{font-family:Postal;src:url(fonts/cormorant-garamond-ru.woff2);font-weight:300 700;font-display:swap}
+@font-face{font-family:Postal;src:url(fonts/italic-ru.woff2);font-style:italic;font-weight:300 700;font-display:swap}
+:root{
+  --rus:Postal,Georgia,serif;--claret:#842b27;--prussia:#254454;
+  --stationery:linear-gradient(125deg,#fff5dba1,#fff6e22e 60%,#cc9d661a),url(tex/paper.jpg) center/100% 100%;
+  --mail-edge:repeating-linear-gradient(125deg,#993934 0 19px,transparent 19px 34px,#345563 34px 53px,transparent 53px 68px);
+  --paper-shadow:0 2px 0 #ab8657,0 4px 4px #24090797,-7px 16px 27px #1702058f,-22px 35px 44px #12020180;
+}
+#stage:not([data-page=games]) #hud{font:600 19px var(--rus),var(--cn);color:#f2d7abae;letter-spacing:.14em}
+#stage:not([data-page=games]) #sound,#again{font:600 18px var(--cn);letter-spacing:.1em}
+#scene.boot{background:radial-gradient(ellipse,#641c1a77,#130306d1),url(bg/velvet.jpg) center/cover}
+.arrival{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:38px;color:#ebce98}
+.arrival .cancel{position:relative;width:315px;right:54px;rotate:-13deg;color:inherit;animation:stamp-in .45s both}
+.arrival span{font:600 25px var(--cn);letter-spacing:.4em}
+@keyframes stamp-in{from{opacity:0;scale:1.85}76%{opacity:1;scale:.96}to{scale:1}}
+.cancel{position:absolute;pointer-events:none;overflow:visible;color:#763329;opacity:.9;transform:rotate(-14deg);font:700 18px var(--rus);mix-blend-mode:multiply}
+.cancel .post-date{font:700 24px var(--rus);letter-spacing:.04em}
+.arrival .cancel{mix-blend-mode:normal}
+.winter-stamp{position:absolute;padding:10px;background:#fcf0d1;rotate:6deg;
+  mask:radial-gradient(circle at 50% 0,transparent 3px,#000 3.5px) 0 0/12px 100% repeat-x,
+    radial-gradient(circle at 50% 100%,transparent 3px,#000 3.5px) 0 0/12px 100% repeat-x,
+    radial-gradient(circle at 0 50%,transparent 3px,#000 3.5px) 0 0/100% 12px repeat-y,
+    radial-gradient(circle at 100% 50%,transparent 3px,#000 3.5px) 0 0/100% 12px repeat-y;
+  mask-composite:intersect;box-shadow:inset 0 0 9px #9a673775}
+.winter-stamp svg{display:block;width:100%;font:700 1em var(--rus);opacity:.95}
+.airmail{position:absolute;display:flex;align-items:center;gap:13px;padding:6px 14px;border:2px solid;color:var(--prussia);font:700 22px var(--rus);letter-spacing:.14em;transform:rotate(-2deg);mix-blend-mode:multiply;opacity:.93}
+.airmail svg{width:44px}
+
+/* The opening: a letter resting under a loose, playable photograph. */
+#scene.title{background:radial-gradient(ellipse at 47% 43%,#f0ae593b,transparent 58%),linear-gradient(105deg,#220c0796,#36000423 51%,#24000475),url(bg/velvet.jpg) center/cover}
+.title .fill{background:linear-gradient(132deg,transparent 35%,#ffdf9112 45%,transparent 58%),radial-gradient(ellipse at 50% 44%,transparent 50%,#0e01026b);z-index:6}
+.post-top{position:absolute;display:flex;align-items:center;gap:28px;top:48px;left:125px;right:128px;color:#f1d1a4;font:600 21px var(--rus);letter-spacing:.22em;z-index:3}
+.post-top span:last-child{font:15px var(--mono);letter-spacing:.14em}
+.post-top i{flex:1;border-top:1px solid #ebcd963b}
+.mail-strip{position:absolute;right:0;top:16px;opacity:.72;rotate:99deg;transform-origin:0 0;filter:drop-shadow(8px 15px 14px #140101ae)}
+.title .mail-strip .corner-film{left:-94px;top:-145px;transform:none;scale:.83;transform-origin:0 0}
+.title .mail-strip img{filter:sepia(.48) brightness(.72) saturate(.71)}
+.under-print{position:absolute;left:1032px;top:153px;width:422px;height:549px;rotate:14deg;background:var(--stationery);padding:16px 16px 47px;box-shadow:var(--paper-shadow)}
+.mail-cover{position:absolute;width:994px;height:579px;left:129px;top:150px;background:var(--stationery);box-shadow:var(--paper-shadow),inset 0 0 60px #89633235;rotate:-3deg;color:var(--prussia);animation:place-mail .8s var(--ease) both}
+.mail-cover:before,.pocket:before,.story-copy:before{content:"";position:absolute;inset:8px;background:var(--mail-edge);padding:11px;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;opacity:.87;mix-blend-mode:multiply;pointer-events:none}
+.mail-cover:after{content:"";position:absolute;inset:24px;border:1px solid #8152324a;pointer-events:none;background:linear-gradient(115deg,transparent 24%,#fff9dd35 41%,transparent 52%),linear-gradient(175deg,transparent 70%,#66360d08 80%,transparent 81%)}
+@keyframes place-mail{from{opacity:.2;translate:-50px 23px;rotate:-6deg}}
+.mail-cover .airmail{top:60px;left:75px}
+.mail-cover .winter-stamp{width:135px;right:149px;top:51px}
+.mail-cover .cancel{width:237px;right:185px;top:66px;animation:stamp-in .35s .46s both}
+.lettering{position:absolute;left:77px;top:130px}
+.lettering div{font:italic 600 63px/1.07 var(--rus);letter-spacing:-.026em;color:var(--claret)}
+.mail-cover .lettering h1{font:600 85px/1.32 var(--cn);letter-spacing:.066em;color:#213f4e;margin:2px 0 23px;text-shadow:0 1px 0 #ffefcf}
+.lettering p{font:600 26px/1.72 var(--cn);letter-spacing:.085em;color:#573e2c}
+.title .mail-cover .start,#rotate #portrait-story,.photo-story .story-actions button:last-child{
+  background:linear-gradient(130deg,#a32c27,#82231f),url(tex/paper.jpg) center/cover;background-blend-mode:multiply;color:#fff2ce;
+  outline:1px solid #f5cf8e93;outline-offset:-6px;border-radius:2px;box-shadow:0 2px 0 #651811,0 6px 11px #5e291937;
+  transition:filter .26s,translate .26s;clip-path:none}
+.title .mail-cover .start{left:76px;bottom:59px;transform:none;display:flex;gap:24px;align-items:center;padding:14px 31px;animation:none;font:600 27px var(--cn);letter-spacing:.13em}
+.title .mail-cover .start span{font:38px/1 var(--rus)}
+.title .mail-cover .start:hover,#rotate #portrait-story:hover,.photo-story .story-actions button:last-child:hover{translate:0 -3px;filter:brightness(1.18)}
+.mail-cover .start:focus-visible,.photo-story button:focus-visible{outline:3px dashed #375364;outline-offset:5px}
+.address{position:absolute;bottom:73px;left:405px;display:flex;align-items:baseline;gap:18px;color:#4c3728;font:600 26px var(--cn);letter-spacing:.1em;border-bottom:1px solid #8864447d;padding-bottom:8px}
+.address small{font:italic 600 24px var(--rus);color:#815b3f;letter-spacing:.015em}
+.address i{width:38px;height:1px;background:currentColor;align-self:center;opacity:.45}
+.title .front-print{left:1023px;top:133px;width:414px;height:588px;padding:17px 17px 72px;transform:rotate(6deg);background:var(--stationery);box-shadow:var(--paper-shadow)}
+.title .front-print img{object-position:center;filter:sepia(.08) contrast(1.03)}
+.title .front-print .tape{width:152px;height:47px;left:126px;top:-17px;transform:rotate(-11deg)}
+.title .front-print b{position:absolute;bottom:16px;left:24px;font:600 29px/1.25 var(--hand);transform:rotate(-5deg);color:var(--claret)}
+.title .front-print .heart{position:static;width:27px;height:25px;margin:0 0 4px 5px;transform:rotate(7deg)}
+.title .front-print span{left:auto;right:20px;bottom:20px;font:600 22px var(--cn);letter-spacing:.02em;color:#3a3028}
+.wax{position:absolute;left:915px;top:542px;width:133px;height:135px;z-index:5;display:grid;place-items:center;border-radius:45% 52% 53% 42%/54% 40% 57% 47%;rotate:-18deg;pointer-events:none;
+  background:radial-gradient(ellipse at 61% 44%,#47060b 47%,#ae2a20 56%,#60100c 60%,#8f1713 66%,#460609 73%);
+  box-shadow:inset 3px 4px 4px #ffaf8177,inset -4px -6px 5px #400205bc,-2px 3px #4c0b0a,-5px 9px 9px #3306007d;transition:rotate .45s,scale .45s}
+.wax>div{width:111px;height:111px;border-radius:50%;background:radial-gradient(ellipse at 60% 28%,#bb3b2b,#8c1c19 58%,#650a0e);box-shadow:inset 1px 4px 7px #430603,1px 2px 2px #ee7d53}
+.wax svg{width:100%;color:#741210;filter:drop-shadow(0 1.5px 1px #fb9570b5) drop-shadow(0 -1px 1px #440409)}
+.title:has(.start:hover) .wax{rotate:-9deg;scale:1.055}
+.mail-links{position:absolute;left:124px;right:125px;bottom:37px;display:flex;align-items:center;justify-content:center;padding-top:16px;border-top:1px solid #f7d29245;z-index:24}
+.title .mail-links .mail-link{position:relative;inset:auto;display:flex;align-items:center;justify-content:center;gap:12px;width:268px;min-width:0;height:62px;padding:0;transform:none;translate:none;scale:1;background:none;box-shadow:none;filter:none;clip-path:none;border-radius:0;color:#f9dfb6;font:600 25px var(--cn);letter-spacing:.12em;transition:color .25s,translate .25s}
+.mail-links .mail-link:after{display:none}
+.mail-links .mail-link:before{display:none}
+.mail-links .mail-link+.mail-link:before{content:"";display:block;position:absolute;inset:18px auto 18px 0;border:none;border-left:1px solid #f9d69a66;pointer-events:none}
+.mail-links .mail-link svg{width:36px;fill:none;stroke:currentColor;stroke-width:1.7}
+.title .mail-links .mail-link:hover{color:#fff4d7;translate:0 -4px}
+#stage[data-page=title] #sound{right:113px;bottom:42px}
+#stage[data-page=title] .vignette{opacity:.78}
+#stage[data-page=title].changing .mail-cover{translate:-15px 20px;transition:translate .38s}
+#stage[data-page=title].changing .wax{scale:.88;rotate:-34deg}
+
+/* The two hands in the opening letter. */
+.open-packet{position:absolute;left:136px;top:176px;width:668px;height:450px;background:url(tex/kraft.jpg) center/cover;transform:rotate(-10deg);box-shadow:var(--paper-shadow)}
+.open-packet .airmail{left:42px;top:40px}
+.open-packet .cancel{top:15px;right:80px;width:207px}
+.loose-print{position:absolute;left:151px;top:253px;transform:rotate(-12deg);width:315px;padding:13px 13px 0;background:var(--stationery);color:#64352a;box-shadow:var(--paper-shadow);font:600 30px/1.8 var(--hand);text-align:center}
+.loose-print img{height:385px}
+.loose-print.second{left:443px;top:310px;transform:rotate(6deg)}
+.loose-print.second .tape{width:115px;left:30%;top:-12px;transform:rotate(-12deg)}
+.envelope .letter{left:781px;top:91px;width:661px;height:685px;padding:44px 60px;background:var(--stationery);box-shadow:var(--paper-shadow);animation:open-letter .72s var(--ease) both}
+@keyframes open-letter{from{transform:translate(-180px,74px) rotate(-6deg);opacity:.12}}
+.envelope .letter header,.envelope .letter footer{display:flex;align-items:baseline;justify-content:space-between;color:var(--claret)}
+.envelope .letter header{font:italic 600 39px/1.2 var(--rus);letter-spacing:0;border-bottom:3px double #7b472c75}
+.envelope .letter time{font:16px var(--mono);letter-spacing:.08em;color:#67513c}
+.envelope .letter h2{margin:27px 0 11px;font:600 32px var(--cn);color:var(--prussia)}
+.envelope .letter p{font:600 25px/1.8 var(--cn);margin:12px 0;letter-spacing:.025em;text-wrap:pretty}
+.envelope .letter footer{margin-top:43px}
+.envelope .letter em{font:600 31px var(--hand);transform:rotate(-3deg)}
+.envelope .letter strong.zh{margin:0;font-size:31px}
+.envelope .turn{font:600 28px var(--cn);bottom:37px;right:260px;color:#ffd692}
+.envelope .turn .under{height:10px;color:#ce6546}
+
+/* Darkroom and the back of each postcard. */
+.rolls .headline h1,.wall-label b,.brand b,.preview strong{font-family:var(--rus)}
+.rolls .headline h1{font:italic 600 78px/1 var(--rus);letter-spacing:-.035em}
+.rolls .headline p{font:600 23px var(--cn);letter-spacing:.21em;margin-top:10px}
+.rolls .headline p:before,.rolls .headline p:after{content:"";display:inline-block;width:54px;vertical-align:middle;height:1px;background:currentColor;opacity:.5;margin:0 14px}
+.can.orange{--base:#ac422b;--print:#ffe1a8}
+.can.green{--base:#24444a;--print:#e8cfa2}
+.can.black{--base:#361e21;--print:#e8c39a}
+.lab-tag small{font:700 15px var(--rus);letter-spacing:.13em}
+.viewer .press,.lightbox .lights-label{font:600 27px var(--cn);letter-spacing:.1em;color:#ffc898}
+.brand small,.brand em,.sheet header,.leaf .insert-tag,.wall-label .mono,.poster p,.poster small{font-family:var(--rus);font-weight:700}
+.brand b,.roll-btn .brand b{letter-spacing:-.035em}
+.preview{border-radius:1px;outline:3px double #94664370;outline-offset:-9px}
+.poster h2{font:700 52px/1.08 var(--rus);letter-spacing:.01em}
+.poster strong{font:600 19px var(--cn)}
+.poster p,.poster small{font-size:14px}
+.wall-label b{font-size:63px}
+.reader .reverse{padding:52px 53px;background:var(--stationery)}
+.reverse .mono{font:700 17px var(--rus);letter-spacing:.11em;color:var(--prussia)}
+.reverse .winter-stamp{width:80px;right:41px;top:24px;padding:7px}
+.reverse .cancel{width:147px;top:51px;right:70px}
+.reverse h2{margin:48px 0 24px;font-size:35px;color:var(--claret)}
+.reverse p{font:600 27px/1.68 var(--cn);text-wrap:pretty}
+.reverse .pencil-note{bottom:154px;right:53px;font-size:34px;color:#7d281f}
+.reverse .inscribed{left:53px;right:53px;bottom:85px;border-top:3px double #7f49285c}
+.reverse .read-back{bottom:23px}
+.leaf .insert-tag{font-size:16px;color:#653a25}
+.letter-leaf .postscript{color:var(--claret)}
+.letter-leaf.right .cancel{left:57px;bottom:67px;width:148px;opacity:.73}
+
+/* Cloth-bound diary with an inset album photograph. */
+.linen,.mail-end{position:absolute;inset:0;text-align:center;overflow:hidden}
+.linen{padding:62px 34px 0 46px;color:#e6c891;text-shadow:0 1px 1px #110d08,0 -1px 0 #77573b;
+  background:linear-gradient(90deg,#0a141b 0,#283e43 3%,#121f26 6%,transparent 9%,transparent 94%,#162e37 100%),repeating-linear-gradient(89deg,#ffe5b113 0 1px,transparent 1px 3px),repeating-linear-gradient(1deg,#13252e44 0 1px,transparent 1px 3px),linear-gradient(123deg,#365359,#13292f),url(tex/grain.png);
+  box-shadow:inset 0 0 17px #060f13}
+.linen-edge{position:absolute;inset:26px 27px 26px 42px;outline:1px solid #cfad6a99;outline-offset:6px;border:3px double #d9bb7eae}
+.linen-edge:before,.linen-edge:after{content:"✦";position:absolute;left:50%;top:-12px;width:37px;font:20px/1.1 Georgia;background:#284147;transform:translateX(-50%)}
+.linen-edge:after{top:auto;bottom:-12px;background:#1c333a}
+.linen small{display:block;font:600 17px var(--rus);letter-spacing:.23em}
+.linen h2{margin:17px 0 1px;font:600 44px var(--cn);letter-spacing:.12em}
+.linen em{display:block;font:italic 600 35px/1.18 var(--rus)}
+.linen-print{width:242px;height:308px;margin:26px auto 23px;outline:1px solid #d5b987;outline-offset:6px;border:3px double #dbbe88;padding:3px;box-shadow:inset 0 0 8px #100a08}
+.linen-print img{filter:sepia(.12)}
+.linen-names{font:600 22px var(--cn);letter-spacing:.16em;margin-bottom:11px}
+.mail-end div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding-bottom:68px;gap:10px;color:#fff1cf;background:linear-gradient(transparent 47%,#1e0d10c2)}
+.mail-end em{font:italic 600 43px var(--rus)}
+.mail-end span{font:600 21px var(--cn);letter-spacing:.14em}
+
+/* Photographs can be read as individual letters in both orientations. */
+#modal:has(.photo-story){background:radial-gradient(ellipse at 48% 38%,#86381d12,#160308b8 89%),url(bg/desk.jpg) center/cover}
+.photo-story{grid-template-columns:717px 648px;gap:39px}
+.photo-story .story-print{background:var(--stationery)}
+.photo-story .story-copy{position:relative;padding:47px 53px 40px;background:var(--stationery);color:#382a21;box-shadow:var(--paper-shadow);rotate:1.4deg}
+.story-copy:before{padding:6px;opacity:.7}
+.photo-story .story-copy nav{border-bottom:1px solid #7c573947;gap:25px}
+.photo-story .story-copy nav button{font-size:22px;color:#705038}
+.photo-story .story-copy nav button[aria-current]{color:#882820;border-color:currentColor}
+.photo-story .story-copy h2{margin:27px 0 19px;font-size:44px;color:var(--prussia)}
+.photo-story .story-copy p{min-height:174px;font:600 25px/1.72 var(--cn);color:#402c1f;letter-spacing:.018em}
+.story-vow{display:block;margin:18px 0 8px;text-align:right;color:var(--claret);transform:rotate(-2deg);font:600 36px/1.17 var(--hand)}
+.story-gloss{display:block;font:600 19px/1.5 var(--cn);letter-spacing:.03em;text-align:right;color:#784738;margin:0 0 13px}
+.photo-story .detail-link{font-size:21px;color:#395565}
+.photo-story .story-actions{margin-top:15px;border-top:3px double #70492d5e;padding-top:15px;gap:19px}
+.photo-story .story-actions button{font-size:23px}
+.photo-story .story-actions button:first-child{font-size:31px;padding-right:10px}
+.photo-story .story-actions button:last-child{padding:14px 23px;transform:none}
+.photo-story .story-copy button:hover{color:var(--claret)}
+.photo-story .story-actions button:last-child:hover{color:#fff4d1}
+@media(max-height:540px),(max-width:960px){
+  .title .mail-links .mail-link{font-size:30px}
+  .photo-story .story-copy p{font-size:28px;line-height:1.54}
+  .story-gloss{font-size:22px}
+  .photo-story .detail-link,.photo-story .story-actions button,.photo-story .story-copy nav button{font-size:24px}
+}
+@media(max-aspect-ratio:6/5){
+  #rotate{background:linear-gradient(140deg,#21030620,#1d010585),url(bg/velvet.jpg) center/cover;gap:4dvh;padding:4dvh 0;overflow:auto}
+  #rotate .pocket{width:min(80vw,52dvh,430px);padding:28px 23px 23px;position:relative;background:var(--stationery);rotate:-3deg;text-align:center;box-shadow:var(--paper-shadow)}
+  .pocket:before{padding:6px;background-size:auto;inset:6px}
+  .pocket em{display:block;font:italic 600 clamp(23px,7vw,42px)/1 var(--rus);color:var(--claret)}
+  .pocket b{display:block;color:var(--prussia);font:600 clamp(23px,6.7vw,37px) var(--cn);letter-spacing:.15em;margin:4px auto 14px}
+  .pocket img{height:min(44dvh,86vw);box-shadow:0 1px 2px #56231044}
+  #rotate #portrait-story{margin:17px auto 0;transform:none;padding:13px 20px;font-size:16px;letter-spacing:.04em}
+  #rotate small{font:600 14px var(--cn);color:#ecd5b2}
+  .photo-story{gap:21px;padding:46px 13px 20px}
+  .photo-story .story-copy{rotate:0deg;padding:17px 23px 20px}
+  .photo-story .story-copy:before{inset:4px;padding:4px}
+  .photo-story .story-copy h2{font-size:24px;margin:17px 0 10px}
+  .photo-story .story-copy p{font-size:16px;line-height:1.65;min-height:0}
+  .photo-story .story-copy nav{gap:4px}
+  .photo-story .story-copy nav button{font-size:clamp(12px,3.7vw,16px);letter-spacing:0}
+  .photo-story .story-actions{gap:6px;justify-content:space-between;padding-top:10px;margin-top:8px}
+  .photo-story .story-actions button,.photo-story .detail-link{font-size:clamp(13px,3.8vw,16px);padding:9px 1px}
+  .photo-story .story-actions button:last-child{margin-left:0;padding:12px 13px}
+  .photo-story .story-actions button:first-child{font-size:19px;padding-right:1px}
+  .story-vow{font-size:clamp(20px,5.7vw,28px);margin:13px 0 6px}
+  .story-gloss{font-size:13px;margin-bottom:7px;letter-spacing:0}
+}

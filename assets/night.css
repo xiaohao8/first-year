@@ -1,0 +1,116 @@
+/* A small print of the actual painting is the invitation on the diary cover. */
+.night-stamp {
+  position:relative;display:inline-block;flex:none;width:2.25em;height:1.65em;
+  rotate:-6deg;border:.12em solid #fff8eb;background:#153365 url(bg/night.webp) 50% 22%/cover;
+  outline:1px solid #9b84674d;box-shadow:-.06em .09em .13em #53351444;
+  transition:rotate .3s,scale .3s
+}
+.night-stamp:after {
+  content:"";position:absolute;right:9%;top:1%;width:.48em;height:.48em;background:#fff2b8;
+  clip-path:polygon(50% 0,60% 41%,100% 50%,60% 59%,50% 100%,40% 59%,0 50%,40% 41%);
+  animation:night-twinkle 3.3s ease-in-out infinite alternate
+}
+@keyframes night-twinkle {from{opacity:.35;scale:.7}to{opacity:1;scale:1.5}}
+.title .mail-links .night-link {width:310px;gap:17px;color:#2c4963;white-space:nowrap}
+button:is(.night-link,#portrait-night):hover .night-stamp {rotate:2deg;scale:1.12}
+.portrait-extra {display:grid;justify-items:center;gap:1.4dvh}
+#rotate #portrait-night {
+  display:flex;align-items:center;justify-content:center;gap:14px;min-height:46px;
+  font:600 clamp(16px,4.8vw,23px) var(--cn);color:#27496b;letter-spacing:.07em
+}
+@media(max-aspect-ratio:6/5){
+  #rotate:has(#portrait-night){gap:2.2dvh;padding-block:3dvh}
+  #rotate:has(#portrait-night) .pocket img{max-height:min(42dvh,calc(85dvh - 288px))}
+}
+@media(max-width:960px),(max-height:540px){
+  .diary .diary-utility:has([data-act=night]){gap:6px}
+  .diary .diary-utility:has([data-act=night]) button{padding-inline:10px}
+}
+
+/* The dialog is independent of the scaled 1600 × 900 darkroom. */
+#starry-night {
+  position:fixed;inset:0;border:0;max-width:none;max-height:none;width:100%;height:100%;
+  margin:0;padding:0;overflow:hidden;background:#07142c;color:#fff5db;isolation:isolate;
+  --edge:clamp(24px,5.4vw,110px);
+  --top:max(env(safe-area-inset-top),clamp(16px,4.6vh,60px));
+  --bottom:max(env(safe-area-inset-bottom),clamp(22px,6vh,80px));
+  --gold:#ffe2a4;
+  font:500 clamp(14px,1.2vw,20px) var(--cn)
+}
+#starry-night::backdrop {background:#07142c}
+#starry-night[open] {animation:night-unveil .65s ease-out both}
+@keyframes night-unveil {from{opacity:0}to{opacity:1}}
+#starry-night :is(.night-haze,.night-picture,.night-light,.night-shade) {
+  position:absolute;inset:0;width:100%;height:100%;pointer-events:none
+}
+#starry-night .night-haze {
+  background:linear-gradient(#031436a1,#020922dd),url(bg/night.webp) center/cover;
+  filter:blur(36px);scale:1.25
+}
+.night-picture img,.night-picture canvas {position:absolute;inset:0;object-fit:fill}
+.night-picture img {box-shadow:0 6px 42px #0007,0 0 0 1px #e4bf7170}
+.night-shade {
+  background:linear-gradient(180deg,#020d2ebb,transparent 21%,transparent 54%,#020c25e6),
+    radial-gradient(ellipse at 53% 43%,transparent 45%,#0611285e 82%,#03091fc9)
+}
+.night-tools,.night-caption,.night-credit {
+  position:absolute;text-shadow:0 2px 9px #06102c,0 1px 3px #06102c99;
+}
+.night-tools {
+  display:flex;align-items:center;gap:clamp(4px,1.35vw,30px);pointer-events:none;
+  left:max(env(safe-area-inset-left),var(--edge));right:max(env(safe-area-inset-right),var(--edge));
+  top:var(--top);margin:-8px -11px
+}
+#starry-night button {
+  display:flex;align-items:center;justify-content:center;gap:.68em;text-shadow:inherit;
+  color:inherit;min-height:46px;min-width:46px;letter-spacing:.1em;pointer-events:auto;
+  transition:color .2s,transform .25s
+}
+.night-tools button:first-child {margin-right:auto;padding:0 11px}
+#starry-night svg {
+  width:clamp(21px,1.8vw,30px);height:auto;stroke:currentColor;stroke-width:1.55;fill:none;
+  stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 3px #041331b0)
+}
+#starry-night button:hover,#starry-night button[aria-pressed=true] {color:var(--gold);transform:translateY(-2px)}
+#starry-night button:focus-visible {outline:1px solid var(--gold);outline-offset:2px}
+.night-tools [data-sky=music][aria-pressed=true] svg {filter:drop-shadow(0 0 5px #ffc258)}
+.night-caption {
+  left:max(env(safe-area-inset-left),var(--edge));bottom:calc(var(--bottom) - 10px);pointer-events:none;
+}
+.night-caption h2 {
+  margin:0 0 .15em -.07em;font:normal clamp(34px,min(4.6vw,8vh),90px)/1.32 var(--pen);
+  letter-spacing:.03em;transform:rotate(-2.5deg);transform-origin:left bottom
+}
+#starry-night [data-sky=wish] {font-size:.96em;color:var(--gold);letter-spacing:.17em}
+#starry-night [data-sky=wish] svg {width:1.15em}
+.night-credit {
+  right:max(env(safe-area-inset-right),var(--edge));bottom:var(--bottom);
+  display:grid;justify-items:end;gap:6px;pointer-events:none;color:var(--gold)
+}
+.night-credit em {font:500 clamp(24px,2.45vw,47px)/1.05 var(--hand);rotate:-4deg}
+.night-credit span {font:500 clamp(12px,1vw,18px) var(--cn);letter-spacing:.21em}
+#starry-night [data-sky=restore] {position:absolute;inset:0;cursor:zoom-out;transform:none;outline-offset:-2px}
+#starry-night.only-art :is(.night-tools,.night-caption,.night-credit,.night-light,.night-shade,.night-haze) {display:none}
+#starry-night.only-art .night-picture img {box-shadow:none}
+@media(max-aspect-ratio:1/1) {
+  #starry-night {--top:max(env(safe-area-inset-top),4dvh);--bottom:max(env(safe-area-inset-bottom),5dvh)}
+  .night-shade {background:none}
+  .night-caption {bottom:auto;top:calc(50% + 40vw + 3dvh);left:0;right:0;display:grid;justify-items:center}
+  .night-caption h2 {font-size:clamp(22px,8vw,54px)}
+  .night-credit {top:calc(25% - 20vw + 2dvh);bottom:auto;left:0;right:0;justify-items:center}
+  .night-credit em {font-size:clamp(30px,8vw,56px)}
+}
+@media(min-aspect-ratio:3/5) and (max-aspect-ratio:1/1) {
+  .night-credit {display:none}
+  .night-caption {bottom:1.4dvh;top:auto}
+  .night-caption h2 {font-size:clamp(24px,4.3dvh,54px)}
+}
+@media(max-height:540px) and (orientation:landscape) {
+  #starry-night {--edge:5vw;--top:max(env(safe-area-inset-top),12px);--bottom:max(env(safe-area-inset-bottom),16px)}
+  .night-tools {gap:3px}
+  .night-caption h2 {font-size:clamp(25px,7.8vh,38px);margin-bottom:0}
+  .night-caption button {font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  #starry-night[open],.night-stamp:after {animation:none}
+}
